@@ -7,6 +7,8 @@ import CursorLoader from "@/components/ui/cursor-loader";
 import { siteConfig } from "@/config/site";
 import { PersonAndWebSiteJsonLd } from "@/components/seo/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from '@vercel/speed-insights/next';
+
 
 const stackSans = localFont({
   src: [
