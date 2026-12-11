@@ -17,7 +17,7 @@ export const NEPALI_TALES_METADATA = {
   yearAndTeam: {
     heading: "2026 & 4 Members",
     members: [
-      "2 Co-Ordinator",
+      "2 Co-Ordinators",
       "1 Product Designer",
       "1 Developer",
       

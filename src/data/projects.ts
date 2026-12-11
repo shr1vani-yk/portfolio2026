@@ -136,6 +136,7 @@ export const PROJECTS: ProjectItem[] = [
     tags: ["Visuals", "NextJS", "Prototyped"],
     image: "/images/projects/thumbnails/nepaliTalesThumbnail.png",
     coverImage: "/images/projects/thumbnails/nepaliTalesThumbnail.png",
+
     logo: "/images/projects/logos/nepaliTalesLogo.png",
     roleLabel: "Product Designer",
     shortTitle: "Nepali Tales",

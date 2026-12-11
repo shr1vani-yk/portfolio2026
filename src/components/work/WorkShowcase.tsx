@@ -262,7 +262,7 @@ export function WorkShowcase() {
                     className="object-cover object-center group-hover:scale-[1.015] transition-transform duration-700 ease-out motion-reduce:transition-none"
                   />
                 ) : (
-                  <div className="w-full h-full flex flex-col items-center justify-center p-8 bg-surface text-center border border-dashed border-border-subtle rounded-2xl lg:rounded-3xl">
+                  <div className="w-full h-full flex flex-col items-center justify-center p-8 bg-surface text-center border border-dashed border-border-subtle rounded-xl lg:rounded-2xl">
                     <span className="font-mono text-xs text-subtle-foreground uppercase tracking-widest">
                       [{project.id}] {project.title}
                     </span>

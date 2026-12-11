@@ -11,13 +11,13 @@ export interface HeroMorphingTitleProps {
   greetingRight?: string;
 }
 
-const DEFAULT_WORDS = ["ORDINARY", "UI/UX", "PRODUCT"];
+const DEFAULT_WORDS = ["INTERACTION", "UI/UX", "PRODUCT"];
 
 export function HeroMorphingTitle({
   className = "",
   words = DEFAULT_WORDS,
   staticWord = "DESIGNER",
-  greetingLeft = "नमस्ते मी",
+  greetingLeft = "Hey I'm",
   greetingRight = "From भारत",
 }: HeroMorphingTitleProps) {
   const firstWordRef = useRef<HTMLSpanElement>(null);
@@ -65,7 +65,7 @@ export function HeroMorphingTitle({
         className={`items-center justify-between w-full select-none ${isStackedOrWrapped ? "hidden" : "hidden md:flex"
           }`}
       >
-        <span className="font-sans font-medium text-base sm:text-lg md:text-xl text-foreground tracking-normal">
+        <span className="font-sans font-light text-base sm:text-lg md:text-xl text-foreground tracking-normal">
           {greetingLeft}
         </span>
         <span className="font-sans text-base sm:text-lg md:text-xl font-light text-foreground tracking-normal">

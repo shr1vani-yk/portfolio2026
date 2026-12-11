@@ -41,7 +41,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     label: "Resume",
-    href: "https://drive.google.com/file/d/1mq3fXZDiRvRBmmTVDeYnpfaU6atgvqDK/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/1B8o8Jn8Sv1eswobqxlSekTuFbyUwPCe-/view?usp=sharing",
     external: true,
     icon: PhosphorIcons.FileCIcon,
   },
